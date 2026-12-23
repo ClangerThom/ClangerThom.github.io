@@ -6,8 +6,8 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
-  baseUrl: ClangerThom.github.io
+  locale: en-GB
+  baseUrl: clangerthom.github.io
   ignorePatterns:
     - private
     - templates
