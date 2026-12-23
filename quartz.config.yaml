@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: clangerthom.github.io
+  baseUrl: ClangerThom.github.io
   ignorePatterns:
     - private
     - templates
